@@ -1,0 +1,1 @@
+# Tech Ethics Resources\n\nTech Ethics Resources - Evidence-based systemic critique.\n\nKeywords: tech, ethics, resources\n\nView full investigation: https://ai-labor-truth.manus.space
